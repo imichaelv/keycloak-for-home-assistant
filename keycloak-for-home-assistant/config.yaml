@@ -1,6 +1,6 @@
 name: "Keycloak for Home Assistant"
 description: "Keycloak addon for Home Assistant"
-version: "1.1.13" # the publish workflow raises this
+version: "1.1.14" # the publish workflow raises this
 slug: "keycloak_for_home_assistant"
 image: "ghcr.io/imichaelv/keycloak-for-home-assistant"
 arch:
