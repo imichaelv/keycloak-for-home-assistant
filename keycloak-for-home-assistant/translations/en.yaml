@@ -4,10 +4,7 @@ configuration:
     description: Set up a first time username. But remove this user after initializing.
   KC_BOOTSTRAP_ADMIN_PASSWORD:
     name: First time login password
-    description: Setup a first time password. But remove this password after initializing.
+    description: Set up a first time password. Needed for a new installation, remove it after initializing.
   HOSTNAME:
     name: The hostname for Keycloak
     description: The url for keycloak
-  DATABASE_TYPE:
-    name: Name of database e.q. mariadb
-    description: The type of database used

@@ -19,7 +19,7 @@
 2. Install PhpMyAdmin from Home Assistant Addon Store
 3. Execute following command to create a database for keycloak<br/>
     `CREATE DATABASE IF NOT EXISTS keycloak CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`
-4. Modify the configuration before first run. (Set up a random user and password for one-time admin creation, keep in mind, this user is temporary. default is admin/admin but this user needs to removed after first login)
+4. Modify the configuration before first run. Set a random user and password for one-time admin creation: without a password no admin user is created. This user is temporary and needs to be removed after the first login.
 5. With Nginx Proxy Manager create a new Host, and fill this host in the config of the addon
 6. Start the application and create a new user inside keycloak and remove the default temporary admin user.
 
